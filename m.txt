@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Sınaq İmtahanı Nəticələri</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f4f4f4; }
+    .box { background: white; padding: 20px; border-radius: 10px; max-width: 600px; margin: auto; }
+    input, button { padding: 10px; margin: 5px 0; width: 100%; }
+    .result { margin-top: 20px; padding: 15px; background: #eef; border-radius: 10px; }
+    .correct { color: green; }
+    .wrong { color: red; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Sınaq İmtahanı Nəticələri</h2>
+    <input type="text" id="exam" placeholder="İmtahan adı (məs: Biologiya)">
+    <input type="text" id="id" placeholder="İş nömrəsi (məs: 101)">
+    <button onclick="checkResult()">Nəticəni Göstər</button>
+    <div id="output" class="result"></div>
+  </div>
+
+  <script>
+    // Şagird nəticələri array olaraq
+    const data = [
+      {
+        exam: "Biologiya",
+        id: "101",
+        name: "Murad Əliyev",
+        answers: ["B","C","D","A","B"],
+        correct: ["B","A","D","A","B"],
+        score: 4
+      },
+      {
+        exam: "Kimya",
+        id: "102",
+        name: "Aysel Quliyeva",
+        answers: ["A","B","C","D","C"],
+        correct: ["A","B","C","A","C"],
+        score: 4
+      }
+    ];
+
+    function checkResult() {
+      let exam = document.getElementById("exam").value.trim();
+      let id = document.getElementById("id").value.trim();
+      let out = document.getElementById("output");
+      out.innerHTM
